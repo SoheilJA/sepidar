@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="SEPIDAR">
+  <path d="M24 4 33.5 17H28l8 11H12l8-11h-5.5L24 4Z" fill="#bd9753"/>
+  <rect x="21.8" y="29" width="4.4" height="12" rx="1.4" fill="#bd9753"/>
+  <path d="M13 44h22" stroke="#bd9753" stroke-width="2.6" stroke-linecap="round"/>
+</svg>
